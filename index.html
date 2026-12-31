@@ -33,9 +33,10 @@ nav { border-bottom: 1px solid var(--ink); }
 .num { width: 40px; color: var(--muted); }
 .name { flex: 1 1 240px; font-size: 36px; font-weight: 500; letter-spacing: -0.02em; }
 .what { flex: 2 1 320px; font-size: 17px; line-height: 1.4; color: var(--soft); }
-.where { display: flex; align-items: center; gap: 8px; }
+.where { display: flex; align-items: center; gap: 8px; min-width: 160px; }
+.quiet .name, .quiet .where { color: var(--muted); }
 .where svg { transition: transform 0.15s ease; }
-.row:hover .where svg { transform: translate(4px, -4px); }
+a.row:hover .where svg { transform: translate(4px, -4px); }
 @media (prefers-reduced-motion: reduce) { .where svg { transition: none; } }
 </style>
 </head>
@@ -62,9 +63,15 @@ nav { border-bottom: 1px solid var(--ink); }
 <span class="what">Short daily stories on the news and any topic you pick, with a quiz at the end.</span>
 <span class="mono where">gettidbit.app <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
 </a>
+<div class="row quiet">
+<span class="mono num">03</span>
+<span class="name">Stealth</span>
+<span class="what">Something new. Not ready to show yet.</span>
+<span class="mono where">soon</span>
+</div>
 </nav>
 <footer class="bar">
-<span>Before: co-founder of ProcessOut, now part of Checkout.com</span>
+<span>&copy; DLC Quest &middot; Before: co-founder of ProcessOut, now part of Checkout.com</span>
 <a href="https://github.com/manuel-huez">github.com/manuel-huez</a>
 </footer>
 </div>
